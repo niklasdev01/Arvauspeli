@@ -1,0 +1,14 @@
+import random
+
+ random.randint(1, 10)
+
+while True:
+    arvaus = int(input("Anna numero (1–10): "))
+
+    if arvaus == salainen:
+        print("Oikein")
+        break
+    elif arvaus < salainen:
+        print("Liian pieni")
+    else:
+        print("Liian suuri")
