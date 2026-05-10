@@ -1,6 +1,6 @@
 import random
 
- random.randint(1, 10)
+salainen = random.randint(1, 10)
 
 while True:
     arvaus = int(input("Anna numero (1–10): "))
